@@ -100,10 +100,6 @@ src/main/java/com/devashish/dynamic/multitenant/
 - **Role-based Access**: Tenant-specific authorization
 - **Request Interceptors**: Automatic tenant resolution
 
-## 📚 Additional Resources
-
-- **Spring Initializr**: [https://start.spring.io/](https://start.spring.io/)
-- **Detailed Article**: [Dynamic Multi-Tenancy with Spring Boot](https://dzone.com/articles/dynamic-multi-tenancy-using-java-spring-boot-sprin)
 
 ## 🤝 Contributing
 
@@ -113,10 +109,3 @@ src/main/java/com/devashish/dynamic/multitenant/
 4. Push to the branch
 5. Create a Pull Request
 
-## 📄 License
-
-This project is licensed under the MIT License - see the LICENSE file for details.
-
----
-
-**Built with ❤️ using Spring Boot**
